@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Leena
 
-<!--
-**leena-12/leena-12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE student building strong DSA and programming skills
+to get SDE internships at product-based companies.
 
-Here are some ideas to get you started:
+## Currently working on
+- DSA in C++ (arrays, linked lists, trees, graphs)
+- Python and Java OOP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Skills
+C, C++, Java, Python, Git, GitHub
+
+## Contact
+Email: leenakinkar0912@gmail.com
+LinkedIn: 
