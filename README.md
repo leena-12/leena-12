@@ -13,4 +13,4 @@ C, C++, Java, Python, Git, GitHub
 
 ## Contact
 Email: leenakinkar0912@gmail.com
-LinkedIn: 
+LinkedIn: www.linkedin.com/in/leena-kinkar
