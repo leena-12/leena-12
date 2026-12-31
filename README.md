@@ -9,7 +9,7 @@ to get SDE internships at product-based companies.
 
 
 ## Skills
-C, C++, Java, Python, Git, GitHub
+C, C++, Java, Python, Git and GitHub
 
 ## Contact
 Email: leenakinkar0912@gmail.com
